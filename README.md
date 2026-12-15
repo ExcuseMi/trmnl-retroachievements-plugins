@@ -8,7 +8,7 @@ Please use this github to handle issues related to these plugins.
 <!-- PLUGIN_STATS_START -->
 ## 🚀 TRMNL RetroAchievements Plugin(s)
 
-*Last updated: 2026-12-13 21:06:44 UTC*
+*Last updated: 2026-12-15 01:02:08 UTC*
 
 
 ## <img src="assets/plugin-images/176378_icon.png" alt="RetroAchievements: Recent Games icon" width="32"/> [RetroAchievements: Recent Games](https://usetrmnl.com/recipes/176378)
@@ -22,7 +22,7 @@ Unofficial <b>RetroAchievements</b> plugin displaying a users <b>recent games</b
 
 | Metric | Value |
 |--------|-------|
-| Installs | 11 |
+| Installs | 12 |
 | Forks | 0 |
 
 ---
